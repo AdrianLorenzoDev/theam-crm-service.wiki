@@ -1,4 +1,4 @@
-**Welcome to the theam-crm-service wiki!**
+# Welcome to the theam-crm-service wiki!
 
 Here you will find information on how the service works
 
