@@ -1,6 +1,6 @@
 # Welcome to the theam-crm-service wiki!
 
-Here you will find information on how the service works
+Here you will find information about how the service works.
 
 The service has 4 endpoints that provides different functionalities:
 
