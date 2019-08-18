@@ -13,7 +13,7 @@ Serves functionalities for managing user information.
 
 ### GET method - /api/users
 
-**Return all users information**
+**Return all users information.**
 
 Response (Status: 200 OK):
 
@@ -34,7 +34,7 @@ Response (Status: 200 OK):
 
 ### GET method - /api/users/{username}
 
-**Return the user information, found by provided username**
+**Return the user information, found by provided username.**
 
 Response (Status: 200 OK):
 
@@ -92,7 +92,7 @@ None
 
 ### DELETE method - /api/users/{id}
 
-**Delete the user specified by provided id**
+**Delete the user specified by provided id.**
 
 Response (Status: 200 OK):
 
