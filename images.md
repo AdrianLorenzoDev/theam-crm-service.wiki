@@ -1,6 +1,6 @@
 # **/api/images - Image storage service**
 
-Serves image storage functionality. Only allows image uploads: not other files allowed.
+Serves **image storage** functionality. **Only allows image uploads**: not other files allowed.
 
 ***
 
