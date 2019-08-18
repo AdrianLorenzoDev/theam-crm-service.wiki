@@ -13,7 +13,7 @@ Serves functionalities for managing customer information.
 
 ### GET method - /api/customers
 
-**Return all customers information**
+**Return all customers information.**
 
 Response (Status: 200 OK):
 
@@ -35,7 +35,7 @@ Response (Status: 200 OK):
 
 ### GET method - /api/customers/{id}
 
-**Return the customer information, found by provided id**
+**Return the customer information, found by provided id.**
 
 Response (Status: 200 OK):
 
@@ -52,7 +52,7 @@ Response (Status: 200 OK):
 
 ### POST method - /api/customers/
 
-**Creates customer**
+**Creates customer.**
 
 Required body data (content type: application/json):
 
@@ -72,7 +72,7 @@ id
 
 ### PUT method - /api/customers/
 
-**Edit customer**
+**Edits customer provided.**
 
 Required body data (content type: application/json):
 
@@ -93,7 +93,7 @@ None
 
 ### DELETE method - /api/customers/{id}
 
-**Delete the customer specified by provided id**
+**Delete the customer specified by provided id.**
 
 Response (Status: 200 OK):
 
