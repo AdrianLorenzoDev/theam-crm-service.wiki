@@ -15,7 +15,7 @@ Serves functionalities for managing customer information.
 
 **Return all customers information**
 
-Response:
+Response (Status: 200 OK):
 
 ```
 [
@@ -37,7 +37,7 @@ Response:
 
 **Return the customer information, found by provided id**
 
-Response:
+Response (Status: 200 OK):
 
 ```
 {
@@ -64,7 +64,7 @@ Required body data (content type: application/json):
   }
 ```
 
-Response:
+Response (Status: 201 CREATED):
 
 ```
 id
@@ -85,7 +85,18 @@ Required body data (content type: application/json):
   }
 ```
 
+Response (Status: 200 OK):
+
+```
+None
+```
+
 ### DELETE method - /api/customers/{id}
 
 **Delete the customer specified by provided id**
 
+Response (Status: 200 OK):
+
+```
+None
+```
