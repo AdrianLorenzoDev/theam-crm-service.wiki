@@ -10,7 +10,6 @@ Service that serves user authentication through **Basic Auth**, providing the us
 
 Required body data (content type: application/json):
 ```
-
 {
   "password": "string",
   "username": "string"
